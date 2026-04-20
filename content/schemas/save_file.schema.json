@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "battleState": {
+      "type": "object"
+    },
+    "campaignID": {
+      "type": "string"
+    },
+    "metadata": {
+      "additionalProperties": false,
+      "properties": {
+        "deviceID": {
+          "type": "string"
+        },
+        "displayName": {
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "autosave",
+            "manual",
+            "quicksave"
+          ]
+        },
+        "playtimeSeconds": {
+          "type": "integer"
+        },
+        "schemaVersion": {
+          "const": 1
+        },
+        "slotID": {
+          "type": "string"
+        },
+        "turnNumber": {
+          "type": "integer"
+        },
+        "updatedAt": {
+          "format": "date-time",
+          "type": "string"
+        }
+      },
+      "required": [
+        "slotID",
+        "kind",
+        "displayName",
+        "updatedAt",
+        "turnNumber",
+        "playtimeSeconds",
+        "schemaVersion",
+        "deviceID"
+      ],
+      "type": "object"
+    },
+    "schemaVersion": {
+      "const": 1
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "metadata",
+    "campaignID",
+    "battleState"
+  ],
+  "title": "Save Game Document",
+  "type": "object"
+}
+

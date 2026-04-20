@@ -1,0 +1,59 @@
+:root {
+  color: #17222f;
+  font-family: "Iowan Old Style", "Palatino Linotype", serif;
+  background:
+    radial-gradient(circle at top left, rgba(178, 202, 156, 0.5), transparent 34%),
+    linear-gradient(135deg, #f3efe3, #d7e2d3);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+.app-shell {
+  margin: 0 auto;
+  max-width: 1080px;
+  padding: 48px 24px 64px;
+}
+
+.hero {
+  max-width: 720px;
+}
+
+.eyebrow {
+  font-size: 0.9rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.lede {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  margin-top: 32px;
+}
+
+.panel {
+  backdrop-filter: blur(6px);
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(23, 34, 47, 0.08);
+  border-radius: 18px;
+  box-shadow: 0 14px 40px rgba(23, 34, 47, 0.1);
+  padding: 20px;
+}
+
+.panel h2 {
+  margin-top: 0;
+}
+
+.panel ul {
+  margin: 0;
+  padding-left: 20px;
+}
+

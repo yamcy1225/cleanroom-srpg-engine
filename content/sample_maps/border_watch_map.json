@@ -1,0 +1,74 @@
+{
+  "defaultTerrain": "plains",
+  "height": 8,
+  "id": "border-watch",
+  "name": "Border Watch",
+  "schemaVersion": 1,
+  "tiles": [
+    {
+      "position": {
+        "x": 3,
+        "y": 2
+      },
+      "terrain": "forest"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 3
+      },
+      "terrain": "forest"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 3
+      },
+      "terrain": "forest"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 1
+      },
+      "terrain": "wall"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 2
+      },
+      "terrain": "wall"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 5
+      },
+      "terrain": "fort"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 5
+      },
+      "terrain": "road"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 5
+      },
+      "terrain": "road"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 5
+      },
+      "terrain": "water"
+    }
+  ],
+  "width": 10
+}
+

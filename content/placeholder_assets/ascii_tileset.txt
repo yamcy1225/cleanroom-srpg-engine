@@ -1,0 +1,7 @@
+PLAIN=.
+FOREST=^
+FORT=#
+ROAD==
+WATER=~
+WALL=X
+

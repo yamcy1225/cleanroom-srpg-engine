@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "units": [
+    {
+      "class": "captain",
+      "id": "vanguard_captain",
+      "role": "frontline leader",
+      "signatureSkill": "rally-strike"
+    },
+    {
+      "class": "mage",
+      "id": "ember_mage_template",
+      "role": "ranged magic attacker",
+      "signatureSkill": "ember-lance"
+    },
+    {
+      "class": "healer",
+      "id": "field_chaplain",
+      "role": "support and sustain",
+      "signatureSkill": "field-mend"
+    },
+    {
+      "class": "shaman",
+      "id": "bog_hexer",
+      "role": "status caster",
+      "signatureSkill": "mire-hex"
+    }
+  ]
+}
+

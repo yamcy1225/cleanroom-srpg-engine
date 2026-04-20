@@ -1,0 +1,685 @@
+{
+  "id": "vertical-slice-battle",
+  "map": {
+    "defaultTerrain": "plains",
+    "height": 8,
+    "id": "border-watch",
+    "name": "Border Watch",
+    "tiles": [
+      {
+        "position": {
+          "x": 3,
+          "y": 2
+        },
+        "terrain": "forest"
+      },
+      {
+        "position": {
+          "x": 3,
+          "y": 3
+        },
+        "terrain": "forest"
+      },
+      {
+        "position": {
+          "x": 4,
+          "y": 3
+        },
+        "terrain": "forest"
+      },
+      {
+        "position": {
+          "x": 5,
+          "y": 1
+        },
+        "terrain": "wall"
+      },
+      {
+        "position": {
+          "x": 5,
+          "y": 2
+        },
+        "terrain": "wall"
+      },
+      {
+        "position": {
+          "x": 5,
+          "y": 5
+        },
+        "terrain": "fort"
+      },
+      {
+        "position": {
+          "x": 6,
+          "y": 5
+        },
+        "terrain": "road"
+      },
+      {
+        "position": {
+          "x": 2,
+          "y": 5
+        },
+        "terrain": "road"
+      },
+      {
+        "position": {
+          "x": 4,
+          "y": 5
+        },
+        "terrain": "water"
+      }
+    ],
+    "width": 10
+  },
+  "objectives": [
+    {
+      "targetUnitID": "enemy_commander",
+      "type": "defeatCommander"
+    },
+    {
+      "targetUnitID": "vanguard_captain",
+      "type": "protectUnit"
+    }
+  ],
+  "postBattleDialogue": [
+    {
+      "speaker": "Captain Rowan",
+      "text": "Hold the ridge. We report the crossing before dusk."
+    },
+    {
+      "speaker": "Mira",
+      "text": "Then the march south begins. This was only the first alarm."
+    }
+  ],
+  "preBattleDialogue": [
+    {
+      "speaker": "Captain Rowan",
+      "text": "Scouts confirm raiders on the east road. We break their line before they reach the watchtower."
+    },
+    {
+      "speaker": "Mira",
+      "text": "Their shaman is shaping the marsh mist. Keep our center tight and leave me a sightline."
+    }
+  ],
+  "schemaVersion": 1,
+  "title": "Border Watch At Dawn",
+  "units": [
+    {
+      "currentHP": 30,
+      "currentMP": 8,
+      "displayName": "Captain Rowan",
+      "equipment": [
+        {
+          "attackBonus": 2,
+          "defenseBonus": 1,
+          "id": "warden-blade",
+          "magicBonus": 0,
+          "name": "Warden Blade",
+          "resistanceBonus": 0
+        }
+      ],
+      "experience": 42,
+      "hasActed": false,
+      "hasMoved": false,
+      "id": "vanguard_captain",
+      "items": [
+        {
+          "cures": [],
+          "healingHP": 10,
+          "id": "field-draught",
+          "name": "Field Draught",
+          "restoresMP": 0
+        }
+      ],
+      "level": 4,
+      "position": {
+        "x": 1,
+        "y": 5
+      },
+      "side": "player",
+      "skills": [
+        {
+          "id": "rally-strike",
+          "inflicts": {
+            "potency": 1,
+            "remainingTurns": 2,
+            "type": "guardBreak"
+          },
+          "kind": "attack",
+          "mpCost": 2,
+          "name": "Rally Strike",
+          "power": 4,
+          "range": 1
+        }
+      ],
+      "stats": {
+        "attack": 10,
+        "defense": 7,
+        "magic": 3,
+        "maxHP": 30,
+        "maxMP": 8,
+        "move": 4,
+        "resistance": 5
+      },
+      "statusEffects": [],
+      "unitClass": "captain"
+    },
+    {
+      "currentHP": 22,
+      "currentMP": 12,
+      "displayName": "Mira",
+      "equipment": [
+        {
+          "attackBonus": 0,
+          "defenseBonus": 0,
+          "id": "ember-focus",
+          "magicBonus": 2,
+          "name": "Ember Focus",
+          "resistanceBonus": 0
+        }
+      ],
+      "experience": 10,
+      "hasActed": false,
+      "hasMoved": false,
+      "id": "ember_mage",
+      "items": [],
+      "level": 3,
+      "position": {
+        "x": 1,
+        "y": 6
+      },
+      "side": "player",
+      "skills": [
+        {
+          "id": "ember-lance",
+          "kind": "magic",
+          "mpCost": 4,
+          "name": "Ember Lance",
+          "power": 6,
+          "range": 3
+        }
+      ],
+      "stats": {
+        "attack": 3,
+        "defense": 3,
+        "magic": 8,
+        "maxHP": 22,
+        "maxMP": 12,
+        "move": 4,
+        "resistance": 6
+      },
+      "statusEffects": [],
+      "unitClass": "mage"
+    },
+    {
+      "currentHP": 24,
+      "currentMP": 10,
+      "displayName": "Tessa",
+      "equipment": [],
+      "experience": 18,
+      "hasActed": false,
+      "hasMoved": false,
+      "id": "field_chaplain",
+      "items": [
+        {
+          "cures": [
+            "poison"
+          ],
+          "healingHP": 0,
+          "id": "antidote-herb",
+          "name": "Antidote Herb",
+          "restoresMP": 0
+        }
+      ],
+      "level": 3,
+      "position": {
+        "x": 0,
+        "y": 4
+      },
+      "side": "player",
+      "skills": [
+        {
+          "id": "field-mend",
+          "kind": "support",
+          "mpCost": 3,
+          "name": "Field Mend",
+          "power": 10,
+          "range": 2
+        }
+      ],
+      "stats": {
+        "attack": 3,
+        "defense": 4,
+        "magic": 7,
+        "maxHP": 24,
+        "maxMP": 10,
+        "move": 4,
+        "resistance": 7
+      },
+      "statusEffects": [],
+      "unitClass": "healer"
+    },
+    {
+      "currentHP": 26,
+      "currentMP": 4,
+      "displayName": "Iben",
+      "equipment": [
+        {
+          "attackBonus": 1,
+          "defenseBonus": 2,
+          "id": "tower-shield",
+          "magicBonus": 0,
+          "name": "Tower Shield",
+          "resistanceBonus": 0
+        }
+      ],
+      "experience": 65,
+      "hasActed": false,
+      "hasMoved": false,
+      "id": "shield_guard",
+      "items": [],
+      "level": 3,
+      "position": {
+        "x": 1,
+        "y": 4
+      },
+      "side": "player",
+      "skills": [],
+      "stats": {
+        "attack": 7,
+        "defense": 8,
+        "magic": 1,
+        "maxHP": 26,
+        "maxMP": 4,
+        "move": 3,
+        "resistance": 4
+      },
+      "statusEffects": [],
+      "unitClass": "guard"
+    },
+    {
+      "currentHP": 20,
+      "currentMP": 6,
+      "displayName": "Cal",
+      "equipment": [],
+      "experience": 12,
+      "hasActed": false,
+      "hasMoved": false,
+      "id": "trail_scout",
+      "items": [
+        {
+          "cures": [],
+          "healingHP": 8,
+          "id": "ration-pack",
+          "name": "Ration Pack",
+          "restoresMP": 0
+        }
+      ],
+      "level": 2,
+      "position": {
+        "x": 2,
+        "y": 4
+      },
+      "side": "player",
+      "skills": [
+        {
+          "id": "venom-dart",
+          "inflicts": {
+            "potency": 2,
+            "remainingTurns": 2,
+            "type": "poison"
+          },
+          "kind": "attack",
+          "mpCost": 2,
+          "name": "Venom Dart",
+          "power": 4,
+          "range": 2
+        }
+      ],
+      "stats": {
+        "attack": 6,
+        "defense": 4,
+        "magic": 2,
+        "maxHP": 20,
+        "maxMP": 6,
+        "move": 5,
+        "resistance": 4
+      },
+      "statusEffects": [],
+      "unitClass": "scout"
+    },
+    {
+      "currentHP": 23,
+      "currentMP": 5,
+      "displayName": "Nox",
+      "equipment": [
+        {
+          "attackBonus": 2,
+          "defenseBonus": 0,
+          "id": "wind-bow",
+          "magicBonus": 0,
+          "name": "Wind Bow",
+          "resistanceBonus": 0
+        }
+      ],
+      "experience": 5,
+      "hasActed": false,
+      "hasMoved": false,
+      "id": "ridge_archer",
+      "items": [],
+      "level": 2,
+      "position": {
+        "x": 0,
+        "y": 6
+      },
+      "side": "player",
+      "skills": [],
+      "stats": {
+        "attack": 7,
+        "defense": 3,
+        "magic": 1,
+        "maxHP": 23,
+        "maxMP": 5,
+        "move": 4,
+        "resistance": 3
+      },
+      "statusEffects": [],
+      "unitClass": "archer"
+    },
+    {
+      "currentHP": 28,
+      "currentMP": 8,
+      "displayName": "Marshal Vargan",
+      "equipment": [
+        {
+          "attackBonus": 2,
+          "defenseBonus": 1,
+          "id": "black-iron",
+          "magicBonus": 0,
+          "name": "Black Iron",
+          "resistanceBonus": 1
+        }
+      ],
+      "experience": 0,
+      "hasActed": false,
+      "hasMoved": false,
+      "id": "enemy_commander",
+      "items": [],
+      "level": 4,
+      "position": {
+        "x": 8,
+        "y": 4
+      },
+      "side": "enemy",
+      "skills": [
+        {
+          "id": "crushing-order",
+          "kind": "attack",
+          "mpCost": 2,
+          "name": "Crushing Order",
+          "power": 5,
+          "range": 1
+        }
+      ],
+      "stats": {
+        "attack": 9,
+        "defense": 7,
+        "magic": 3,
+        "maxHP": 28,
+        "maxMP": 8,
+        "move": 4,
+        "resistance": 5
+      },
+      "statusEffects": [],
+      "unitClass": "commander"
+    },
+    {
+      "currentHP": 18,
+      "currentMP": 6,
+      "displayName": "Bog Hexer",
+      "equipment": [],
+      "experience": 0,
+      "hasActed": false,
+      "hasMoved": false,
+      "id": "enemy_shaman",
+      "items": [],
+      "level": 3,
+      "position": {
+        "x": 7,
+        "y": 5
+      },
+      "side": "enemy",
+      "skills": [
+        {
+          "id": "mire-hex",
+          "inflicts": {
+            "potency": 2,
+            "remainingTurns": 2,
+            "type": "poison"
+          },
+          "kind": "magic",
+          "mpCost": 3,
+          "name": "Mire Hex",
+          "power": 4,
+          "range": 3
+        }
+      ],
+      "stats": {
+        "attack": 3,
+        "defense": 3,
+        "magic": 7,
+        "maxHP": 18,
+        "maxMP": 6,
+        "move": 4,
+        "resistance": 5
+      },
+      "statusEffects": [],
+      "unitClass": "shaman"
+    },
+    {
+      "currentHP": 20,
+      "currentMP": 3,
+      "displayName": "Scout A",
+      "equipment": [],
+      "experience": 0,
+      "hasActed": false,
+      "hasMoved": false,
+      "id": "enemy_scout_a",
+      "items": [],
+      "level": 2,
+      "position": {
+        "x": 5,
+        "y": 6
+      },
+      "side": "enemy",
+      "skills": [],
+      "stats": {
+        "attack": 6,
+        "defense": 3,
+        "magic": 1,
+        "maxHP": 20,
+        "maxMP": 3,
+        "move": 5,
+        "resistance": 2
+      },
+      "statusEffects": [],
+      "unitClass": "scout"
+    },
+    {
+      "currentHP": 20,
+      "currentMP": 3,
+      "displayName": "Scout B",
+      "equipment": [],
+      "experience": 0,
+      "hasActed": false,
+      "hasMoved": false,
+      "id": "enemy_scout_b",
+      "items": [],
+      "level": 2,
+      "position": {
+        "x": 6,
+        "y": 6
+      },
+      "side": "enemy",
+      "skills": [],
+      "stats": {
+        "attack": 6,
+        "defense": 3,
+        "magic": 1,
+        "maxHP": 20,
+        "maxMP": 3,
+        "move": 5,
+        "resistance": 2
+      },
+      "statusEffects": [],
+      "unitClass": "scout"
+    },
+    {
+      "currentHP": 24,
+      "currentMP": 2,
+      "displayName": "Raider A",
+      "equipment": [],
+      "experience": 0,
+      "hasActed": false,
+      "hasMoved": false,
+      "id": "enemy_raider_a",
+      "items": [],
+      "level": 2,
+      "position": {
+        "x": 7,
+        "y": 3
+      },
+      "side": "enemy",
+      "skills": [],
+      "stats": {
+        "attack": 7,
+        "defense": 4,
+        "magic": 1,
+        "maxHP": 24,
+        "maxMP": 2,
+        "move": 4,
+        "resistance": 3
+      },
+      "statusEffects": [],
+      "unitClass": "raider"
+    },
+    {
+      "currentHP": 24,
+      "currentMP": 2,
+      "displayName": "Raider B",
+      "equipment": [],
+      "experience": 0,
+      "hasActed": false,
+      "hasMoved": false,
+      "id": "enemy_raider_b",
+      "items": [],
+      "level": 2,
+      "position": {
+        "x": 8,
+        "y": 3
+      },
+      "side": "enemy",
+      "skills": [],
+      "stats": {
+        "attack": 7,
+        "defense": 4,
+        "magic": 1,
+        "maxHP": 24,
+        "maxMP": 2,
+        "move": 4,
+        "resistance": 3
+      },
+      "statusEffects": [],
+      "unitClass": "raider"
+    },
+    {
+      "currentHP": 24,
+      "currentMP": 2,
+      "displayName": "Raider C",
+      "equipment": [],
+      "experience": 0,
+      "hasActed": false,
+      "hasMoved": false,
+      "id": "enemy_raider_c",
+      "items": [],
+      "level": 2,
+      "position": {
+        "x": 7,
+        "y": 4
+      },
+      "side": "enemy",
+      "skills": [],
+      "stats": {
+        "attack": 7,
+        "defense": 4,
+        "magic": 1,
+        "maxHP": 24,
+        "maxMP": 2,
+        "move": 4,
+        "resistance": 3
+      },
+      "statusEffects": [],
+      "unitClass": "raider"
+    },
+    {
+      "currentHP": 26,
+      "currentMP": 1,
+      "displayName": "Brute",
+      "equipment": [],
+      "experience": 0,
+      "hasActed": false,
+      "hasMoved": false,
+      "id": "enemy_brute",
+      "items": [],
+      "level": 3,
+      "position": {
+        "x": 9,
+        "y": 4
+      },
+      "side": "enemy",
+      "skills": [],
+      "stats": {
+        "attack": 8,
+        "defense": 5,
+        "magic": 0,
+        "maxHP": 26,
+        "maxMP": 1,
+        "move": 3,
+        "resistance": 2
+      },
+      "statusEffects": [],
+      "unitClass": "brute"
+    },
+    {
+      "currentHP": 19,
+      "currentMP": 0,
+      "displayName": "Bowman",
+      "equipment": [],
+      "experience": 0,
+      "hasActed": false,
+      "hasMoved": false,
+      "id": "enemy_bowman",
+      "items": [],
+      "level": 2,
+      "position": {
+        "x": 9,
+        "y": 2
+      },
+      "side": "enemy",
+      "skills": [],
+      "stats": {
+        "attack": 6,
+        "defense": 3,
+        "magic": 0,
+        "maxHP": 19,
+        "maxMP": 0,
+        "move": 4,
+        "resistance": 2
+      },
+      "statusEffects": [],
+      "unitClass": "archer"
+    }
+  ]
+}
+
